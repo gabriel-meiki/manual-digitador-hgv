@@ -1,0 +1,1509 @@
+{
+  "versao": "0.5",
+  "atualizado_em": "2026-09-17",
+  "regras": {
+    "setor_solicitante": {
+      "especialidade_medica_prontuario": "Usar a especialidade médica registrada no prontuário do paciente."
+    },
+    "setores": {
+      "47": "Laboratório do hospital",
+      "52": "Raio X"
+    }
+  },
+  "procedimentos": [
+    {
+      "codigo": "0202030636",
+      "nome": "Dosagem de anticorpos contra o antígeno de superfície do vírus da hepatite B (anti-HBS)",
+      "apelidos": [
+        "anti hbs",
+        "anti-hbs",
+        "antihbs",
+        "anticorpo hepatite b",
+        "hbs"
+      ],
+      "descricao": "Exame de sangue que mede os anticorpos produzidos contra o vírus da hepatite B, usado para avaliar imunidade, seja por vacinação ou por infecção anterior.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010023",
+      "nome": "Determinação de capacidade de fixação do ferro",
+      "apelidos": [
+        "capacidade de fixação do ferro",
+        "capacidade total de ligação do ferro"
+      ],
+      "descricao": "Exame de sangue que mede a capacidade do sangue de transportar ferro, usado junto com o ferro sérico e a transferrina na avaliação de anemias e de distúrbios do ferro.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010392",
+      "nome": "Dosagem de ferro sérico",
+      "apelidos": [
+        "ferro",
+        "ferro serico",
+        "ferro sérico"
+      ],
+      "descricao": "Exame de sangue que mede a quantidade de ferro circulante, usado na investigação de anemias e de excesso ou falta de ferro no organismo.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010384",
+      "nome": "Dosagem de ferritina",
+      "apelidos": [
+        "ferritina"
+      ],
+      "descricao": "Exame de sangue que mede a ferritina, proteína que armazena ferro, usado para avaliar as reservas de ferro do organismo.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010660",
+      "nome": "Dosagem de transferrina",
+      "apelidos": [
+        "transferrina"
+      ],
+      "descricao": "Exame de sangue que mede a transferrina, proteína responsável pelo transporte de ferro no sangue, usado junto com outros exames de ferro.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202050017",
+      "nome": "Análise de caracteres físicos, elementos e sedimento da urina",
+      "apelidos": [
+        "urina",
+        "eas",
+        "urina tipo 1",
+        "urina rotina",
+        "sumario de urina",
+        "sumário de urina",
+        "parcial de urina",
+        "elementos anormais e sedimento"
+      ],
+      "descricao": "Exame de urina de rotina que avalia aspecto, cor, composição química e presença de células ou cristais ao microscópio, usado na triagem de infecções e doenças renais.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010325",
+      "nome": "Dosagem de creatinofosfoquinase (CPK)",
+      "apelidos": [
+        "cpk",
+        "ck",
+        "creatinofosfoquinase",
+        "creatino fosfoquinase"
+      ],
+      "descricao": "Exame de sangue que mede a enzima CPK, que se eleva em lesões de músculos, incluindo o músculo do coração.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010554",
+      "nome": "Dosagem de lipase",
+      "apelidos": [
+        "lipase"
+      ],
+      "descricao": "Exame de sangue que mede a enzima lipase, produzida principalmente pelo pâncreas, usado na investigação de pancreatite.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010180",
+      "nome": "Dosagem de amilase",
+      "apelidos": [
+        "amilase"
+      ],
+      "descricao": "Exame de sangue que mede a enzima amilase, produzida pelo pâncreas e pelas glândulas salivares, usado na investigação de doenças pancreáticas.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020290",
+      "nome": "Dosagem de fibrinogênio",
+      "apelidos": [
+        "fibrinogenio",
+        "fibrinogênio"
+      ],
+      "descricao": "Exame de sangue que mede o fibrinogênio, proteína essencial para a coagulação, usado na avaliação de distúrbios de coagulação.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010503",
+      "nome": "Dosagem de hemoglobina glicosilada",
+      "apelidos": [
+        "hemoglobina glicosilada",
+        "hemoglobina glicolisada",
+        "hemoglobina glicada",
+        "hba1c",
+        "a1c",
+        "glicada"
+      ],
+      "descricao": "Exame de sangue que reflete a média da glicose nos últimos meses, usado no diagnóstico e no acompanhamento do diabetes.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202060250",
+      "nome": "Dosagem de hormônio tireoestimulante (TSH)",
+      "apelidos": [
+        "tsh",
+        "hormonio tireoestimulante",
+        "tireoestimulante"
+      ],
+      "descricao": "Exame de sangue que mede o hormônio estimulante da tireoide, usado para avaliar o funcionamento dessa glândula.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202090140",
+      "nome": "Dosagem de sódio e cloro no suor (com coleta)",
+      "apelidos": [
+        "teste do suor",
+        "sodio e cloro no suor",
+        "sódio e cloro no suor",
+        "cloro no suor"
+      ],
+      "descricao": "Exame que mede a concentração de sódio e cloro no suor após coleta, usado principalmente na triagem de fibrose cística.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202030962",
+      "nome": "Pesquisa de antígeno carcinoembrionário (CEA)",
+      "apelidos": [
+        "cea",
+        "antigeno carcinoembrionario",
+        "antígeno carcinoembrionário",
+        "marcador tumoral cea",
+        "ca 125",
+        "ca-125",
+        "ca125"
+      ],
+      "descricao": "Exame de sangue que mede marcadores tumorais, usado no acompanhamento de alguns tipos de câncer. Neste cadastro, também é utilizado para o CA-125.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0,
+      "observacao": "CEA e CA-125 são marcadores tumorais distintos, mas o hospital fatura ambos sob este mesmo código."
+    },
+    {
+      "codigo": "0202010368",
+      "nome": "Dosagem de desidrogenase láctica (LDH)",
+      "apelidos": [
+        "dhl",
+        "ldh",
+        "lda",
+        "desidrogenase latica",
+        "desidrogenase láctica",
+        "desidrogenase lactica"
+      ],
+      "descricao": "Exame de sangue que mede a enzima desidrogenase láctica, presente em vários tecidos, usado como indicador geral de lesão celular.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202030091",
+      "nome": "Dosagem de alfafetoproteína",
+      "apelidos": [
+        "afp",
+        "alfa fetoproteina",
+        "alfa-fetoproteína",
+        "alfafetoproteina",
+        "fetoproteina"
+      ],
+      "descricao": "Exame de sangue que mede a alfafetoproteína, marcador usado no acompanhamento de certos tumores e na avaliação durante a gestação.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020150",
+      "nome": "Determinação de velocidade de hemossedimentação (VHS)",
+      "apelidos": [
+        "vhs",
+        "vsh",
+        "hemossedimentacao",
+        "hemossedimentação",
+        "velocidade de hemossedimentacao"
+      ],
+      "descricao": "Exame de sangue que mede a velocidade com que as hemácias sedimentam, usado como indicador inespecífico de inflamação.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202060217",
+      "nome": "Dosagem de gonadotrofina coriônica humana (HCG)",
+      "apelidos": [
+        "bhcg",
+        "beta hcg",
+        "b-hcg",
+        "hcg",
+        "beta",
+        "gonadotrofina corionica"
+      ],
+      "descricao": "Exame de sangue que mede o hormônio HCG, usado na confirmação e no acompanhamento da gravidez e em algumas outras condições.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202050114",
+      "nome": "Dosagem de proteínas na urina de 24 horas",
+      "apelidos": [
+        "dosagem de urina",
+        "dosagem de proteinas",
+        "proteinuria 24h",
+        "proteinúria de 24 horas",
+        "urina de 24 horas"
+      ],
+      "descricao": "Exame que mede a quantidade de proteínas eliminadas na urina ao longo de 24 horas, usado na avaliação da função dos rins.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202060233",
+      "nome": "Dosagem de hormônio folículo-estimulante (FSH)",
+      "apelidos": [
+        "fsh",
+        "hormonio foliculo estimulante",
+        "folículo estimulante"
+      ],
+      "descricao": "Exame de sangue que mede o hormônio folículo-estimulante, usado na avaliação da função reprodutiva e hormonal.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202060241",
+      "nome": "Dosagem de hormônio luteinizante (LH)",
+      "apelidos": [
+        "lh",
+        "hormonio luteinizante",
+        "luteinizante"
+      ],
+      "descricao": "Exame de sangue que mede o hormônio luteinizante, usado na avaliação da função reprodutiva e hormonal.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202060292",
+      "nome": "Dosagem de progesterona",
+      "apelidos": [
+        "progesterona"
+      ],
+      "descricao": "Exame de sangue que mede o hormônio progesterona, usado na avaliação da função reprodutiva e no acompanhamento da gestação.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202060349",
+      "nome": "Dosagem de testosterona",
+      "apelidos": [
+        "testosterona",
+        "testoterona"
+      ],
+      "descricao": "Exame de sangue que mede o hormônio testosterona, usado na avaliação hormonal e reprodutiva.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202060209",
+      "nome": "Dosagem de globulinas",
+      "apelidos": [
+        "globulina",
+        "globulinas"
+      ],
+      "descricao": "Exame de sangue que mede as globulinas, grupo de proteínas ligado à defesa do organismo, usado junto com a albumina na avaliação das proteínas do sangue.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010120",
+      "nome": "Dosagem de ácido úrico",
+      "apelidos": [
+        "ac. urico",
+        "ácido úrico",
+        "acido urico"
+      ],
+      "descricao": "Exame de sangue que mede o ácido úrico, usado na investigação de gota e na avaliação da função dos rins.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010627",
+      "nome": "Dosagem de albumina",
+      "apelidos": [
+        "albumina"
+      ],
+      "descricao": "Exame de sangue que mede a albumina, principal proteína do plasma, usado na avaliação do estado nutricional e da função do fígado.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010201",
+      "nome": "Dosagem de bilirrubina total e frações",
+      "apelidos": [
+        "bilirrubina",
+        "bilirrubinas",
+        "bt",
+        "bd",
+        "bi"
+      ],
+      "descricao": "Exame de sangue que mede a bilirrubina total e suas frações, usado na avaliação do fígado e das vias biliares.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010210",
+      "nome": "Dosagem de cálcio",
+      "apelidos": [
+        "calcio",
+        "cálcio"
+      ],
+      "descricao": "Exame de sangue que mede o cálcio, usado na avaliação do metabolismo ósseo, da paratireoide e de outras condições.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010260",
+      "nome": "Dosagem de cloreto",
+      "apelidos": [
+        "cloreto",
+        "cloro",
+        "cl"
+      ],
+      "descricao": "Exame de sangue que mede o cloreto, eletrólito importante para o equilíbrio de líquidos e ácidos no organismo.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0,
+      "observacao": "Componente do ionograma."
+    },
+    {
+      "codigo": "0202010295",
+      "nome": "Dosagem de colesterol total",
+      "apelidos": [
+        "colesterol"
+      ],
+      "descricao": "Exame de sangue que mede o colesterol total, usado na avaliação do risco cardiovascular.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010317",
+      "nome": "Dosagem de creatinina",
+      "apelidos": [
+        "creatinina"
+      ],
+      "descricao": "Exame de sangue que mede a creatinina, usado na avaliação da função dos rins.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202080080",
+      "nome": "Cultura de bactérias para identificação",
+      "apelidos": [
+        "cultura geral",
+        "cultura",
+        "cultura de bacterias"
+      ],
+      "descricao": "Exame que cultiva amostras biológicas para identificar bactérias causadoras de infecção.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010465",
+      "nome": "Dosagem de gama-glutamiltransferase (Gama GT)",
+      "apelidos": [
+        "gama",
+        "gama gt",
+        "ggt"
+      ],
+      "descricao": "Exame de sangue que mede a enzima Gama GT, usado na avaliação do fígado e das vias biliares.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010732",
+      "nome": "Gasometria (pH, PCO2, PO2, bicarbonato, AS2 (excesso ou déficit de base))",
+      "apelidos": [
+        "bicarbonato",
+        "gasometria bicarbonato",
+        "hco3",
+        "gasometria",
+        "gasometria 02",
+        "gasometria o2"
+      ],
+      "descricao": "Exame de sangue que avalia o equilíbrio ácido-base e as trocas gasosas, medindo pH, PCO2, PO2, bicarbonato e excesso ou déficit de base. Neste cadastro, é usado como o 'bicarbonato' do ionograma.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0,
+      "observacao": "No formulário aparece como 'Gasometria'; o apelido de uso no hospital é 'bicarbonato'. Componente do ionograma."
+    },
+    {
+      "codigo": "0202010473",
+      "nome": "Dosagem de glicose",
+      "apelidos": [
+        "glicose",
+        "glicemia"
+      ],
+      "descricao": "Exame de sangue que mede a glicose, usado no diagnóstico e no controle do diabetes.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202080153",
+      "nome": "Hemocultura",
+      "apelidos": [
+        "hemocultura"
+      ],
+      "descricao": "Exame que cultiva uma amostra de sangue para detectar bactérias ou fungos na corrente sanguínea.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020380",
+      "nome": "Hemograma completo",
+      "apelidos": [
+        "hemograma",
+        "hemograma completo"
+      ],
+      "descricao": "Exame de sangue que avalia as células sanguíneas (glóbulos vermelhos, glóbulos brancos e plaquetas), usado na investigação de anemias, infecções e outras alterações.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020304",
+      "nome": "Dosagem de hemoglobina",
+      "apelidos": [
+        "hemoglobina"
+      ],
+      "descricao": "Exame de sangue que mede a hemoglobina, proteína dos glóbulos vermelhos que transporta oxigênio, usado na avaliação de anemias.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020398",
+      "nome": "Leucograma",
+      "apelidos": [
+        "leucograma"
+      ],
+      "descricao": "Exame que conta e classifica os glóbulos brancos do sangue, usado na avaliação de infecções e processos inflamatórios.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202090600",
+      "nome": "Contagem global de células no líquor",
+      "apelidos": [
+        "lcr",
+        "liquor",
+        "líquor",
+        "liquido cefalorraquidiano",
+        "contagem de celulas no liquor"
+      ],
+      "descricao": "Exame que conta o total de células no líquor, líquido que envolve o cérebro e a medula espinhal, usado na investigação de infecções e outras doenças do sistema nervoso.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010430",
+      "nome": "Dosagem de fósforo",
+      "apelidos": [
+        "fosforo",
+        "fósforo"
+      ],
+      "descricao": "Exame de sangue que mede o fósforo, usado na avaliação do metabolismo ósseo e da função dos rins.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010422",
+      "nome": "Dosagem de fosfatase alcalina",
+      "apelidos": [
+        "fosf. alcalina",
+        "fosfatase alcalina"
+      ],
+      "descricao": "Exame de sangue que mede a enzima fosfatase alcalina, usado na avaliação do fígado, das vias biliares e dos ossos.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010562",
+      "nome": "Dosagem de magnésio",
+      "apelidos": [
+        "magnesio",
+        "magnésio"
+      ],
+      "descricao": "Exame de sangue que mede o magnésio, mineral importante para músculos e nervos.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202090191",
+      "nome": "Mielograma",
+      "apelidos": [
+        "mielograma"
+      ],
+      "descricao": "Exame que analisa as células da medula óssea, usado na investigação de doenças do sangue.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010570",
+      "nome": "Dosagem de muco-proteínas",
+      "apelidos": [
+        "mucoproteina",
+        "mucoproteína",
+        "mucoproteinas",
+        "muco-proteinas",
+        "muco proteinas"
+      ],
+      "descricao": "Exame de sangue que mede as mucoproteínas, proteínas que se elevam em processos inflamatórios.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202040127",
+      "nome": "Pesquisa de ovos e cistos de parasitas",
+      "apelidos": [
+        "parasitologico",
+        "parasitológico",
+        "epf",
+        "pesquisa de ovos e cistos"
+      ],
+      "descricao": "Exame que procura ovos e cistos de parasitas em amostras, em geral de fezes, usado no diagnóstico de parasitoses intestinais.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202030202",
+      "nome": "Dosagem de proteína C reativa",
+      "apelidos": [
+        "pcr",
+        "proteina c reativa",
+        "proteína c reativa"
+      ],
+      "descricao": "Exame de sangue que mede a proteína C reativa, indicador de inflamação e infecção.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0,
+      "observacao": "Existem dois códigos de PCR: dosagem (0202030202, usado na folha de admissão) e determinação quantitativa (0202030083, usado na ficha de faturamento)."
+    },
+    {
+      "codigo": "0202030083",
+      "nome": "Determinação quantitativa de proteína C reativa",
+      "apelidos": [
+        "pcr",
+        "pcr quantitativa",
+        "proteina c reativa",
+        "proteína c reativa"
+      ],
+      "descricao": "Exame de sangue que mede a quantidade de proteína C reativa, indicador de inflamação e infecção, usado também no acompanhamento da resposta ao tratamento.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0,
+      "observacao": "Existem dois códigos de PCR: dosagem (0202030202, usado na folha de admissão) e determinação quantitativa (0202030083, usado na ficha de faturamento)."
+    },
+    {
+      "codigo": "0202010619",
+      "nome": "Dosagem de proteínas totais",
+      "apelidos": [
+        "proteinas totais",
+        "proteínas totais"
+      ],
+      "descricao": "Exame de sangue que mede as proteínas totais, usado na avaliação nutricional e da função do fígado e dos rins.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202080072",
+      "nome": "Bacterioscopia (coloração de Gram)",
+      "apelidos": [
+        "pesquisa bk",
+        "bacterioscopia",
+        "gram",
+        "coloracao de gram"
+      ],
+      "descricao": "Exame que observa bactérias ao microscópio após coloração de Gram, permitindo classificá-las rapidamente. Conhecido internamente como Pesquisa BK.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0,
+      "observacao": "Na folha de admissão este exame aparece como 'Pesquisa BK'. Na ficha de faturamento, 'Pesquisa BK' é o teste rápido LF-LAM (0214010198)."
+    },
+    {
+      "codigo": "0214010198",
+      "nome": "Teste rápido LF-LAM para tuberculose",
+      "apelidos": [
+        "pesquisa bk",
+        "bk",
+        "lf-lam",
+        "lflam",
+        "teste rápido tuberculose"
+      ],
+      "descricao": "Teste rápido que detecta um componente da bactéria da tuberculose (LAM) em amostra de urina, usado no diagnóstico em pessoas com imunidade muito baixa.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0,
+      "observacao": "Na ficha de faturamento aparece como 'Pesquisa BK'. Na folha de admissão, 'Pesquisa BK' aparece no código 0202080072 (Bacterioscopia de Gram)."
+    },
+    {
+      "codigo": "0202010600",
+      "nome": "Dosagem de potássio",
+      "apelidos": [
+        "potassio",
+        "potássio",
+        "k"
+      ],
+      "descricao": "Exame de sangue que mede o potássio, eletrólito essencial para o funcionamento dos músculos e do coração.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0,
+      "observacao": "Componente do ionograma."
+    },
+    {
+      "codigo": "0202010635",
+      "nome": "Dosagem de sódio",
+      "apelidos": [
+        "sodio",
+        "sódio",
+        "na"
+      ],
+      "descricao": "Exame de sangue que mede o sódio, eletrólito essencial para o equilíbrio de líquidos do organismo.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0,
+      "observacao": "Componente do ionograma."
+    },
+    {
+      "codigo": "0202020495",
+      "nome": "Prova de retração do coágulo",
+      "apelidos": [
+        "tstc",
+        "retracao do coagulo",
+        "retração do coágulo"
+      ],
+      "descricao": "Exame que observa a retração do coágulo formado pelo sangue, usado na avaliação da função das plaquetas.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020100",
+      "nome": "Tempo de sangramento",
+      "apelidos": [
+        "temp. sang.",
+        "tempo de sangramento"
+      ],
+      "descricao": "Exame que mede o tempo que o sangramento leva para parar, usado na avaliação da função das plaquetas.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020070",
+      "nome": "Tempo de coagulação",
+      "apelidos": [
+        "temp. coag.",
+        "tempo de coagulacao",
+        "tempo de coagulação"
+      ],
+      "descricao": "Exame que mede o tempo que o sangue leva para coagular, usado na avaliação geral da coagulação.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020134",
+      "nome": "Determinação de tempo de tromboplastina parcial ativada (TTP ativada)",
+      "apelidos": [
+        "ttpa",
+        "tempo de tromboplastina parcial ativada",
+        "ttp ativada"
+      ],
+      "descricao": "Exame de sangue que mede o tempo de coagulação por uma via específica, usado na avaliação de distúrbios de coagulação e no controle de anticoagulantes como a heparina.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010678",
+      "nome": "Dosagem de triglicerídeos",
+      "apelidos": [
+        "triglicerideo",
+        "triglicerídeo",
+        "triglicerideos",
+        "triglicerídeos"
+      ],
+      "descricao": "Exame de sangue que mede os triglicerídeos, tipo de gordura circulante, usado na avaliação do risco cardiovascular.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010643",
+      "nome": "Dosagem de transaminase glutâmico-oxalacética (TGO)",
+      "apelidos": [
+        "tgo",
+        "ast",
+        "transaminase glutamico oxalacetica"
+      ],
+      "descricao": "Exame de sangue que mede a enzima TGO (AST), usado na avaliação do fígado e de lesões musculares.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010651",
+      "nome": "Dosagem de transaminase glutâmico-pirúvica (TGP)",
+      "apelidos": [
+        "tgp",
+        "alt",
+        "transaminase glutamico piruvica"
+      ],
+      "descricao": "Exame de sangue que mede a enzima TGP (ALT), usado na avaliação do fígado.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020487",
+      "nome": "Prova de consumo de protrombina",
+      "apelidos": [
+        "tpae"
+      ],
+      "descricao": "Exame que avalia o consumo de protrombina durante a coagulação, usado na investigação de distúrbios da coagulação.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202010694",
+      "nome": "Dosagem de ureia",
+      "apelidos": [
+        "ureia"
+      ],
+      "descricao": "Exame de sangue que mede a ureia, usado na avaliação da função dos rins.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202031110",
+      "nome": "Teste não treponêmico para detecção de sífilis para população geral (exceto gestante, parceiro ou parceria)",
+      "apelidos": [
+        "vdrl"
+      ],
+      "descricao": "Exame de sangue de triagem para sífilis, que detecta anticorpos não específicos e é usado também no acompanhamento do tratamento.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202031209",
+      "nome": "Dosagem de troponina",
+      "apelidos": [
+        "troponina",
+        "troponinas",
+        "marcador cardiaco",
+        "marcador cardíaco"
+      ],
+      "descricao": "Exame de sangue que mede a troponina, proteína liberada quando há lesão do músculo do coração, usado na investigação de infarto e de outras lesões cardíacas.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204040019",
+      "nome": "Radiografia de antebraço",
+      "apelidos": [
+        "antebraço",
+        "rx antebraço",
+        "raio x antebraço"
+      ],
+      "descricao": "Exame de imagem por raios X do antebraço, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204040051",
+      "nome": "Radiografia de braço",
+      "apelidos": [
+        "braço",
+        "rx braço",
+        "raio x braço"
+      ],
+      "descricao": "Exame de imagem por raios X do braço, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204040060",
+      "nome": "Radiografia de clavícula",
+      "apelidos": [
+        "clavícula",
+        "rx clavícula",
+        "raio x clavícula"
+      ],
+      "descricao": "Exame de imagem por raios X da clavícula, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204040078",
+      "nome": "Radiografia de cotovelo",
+      "apelidos": [
+        "cotovelo",
+        "rx cotovelo",
+        "raio x cotovelo"
+      ],
+      "descricao": "Exame de imagem por raios X do cotovelo, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204060109",
+      "nome": "Radiografia de calcâneo",
+      "apelidos": [
+        "calcâneo",
+        "rx calcâneo",
+        "raio x calcâneo"
+      ],
+      "descricao": "Exame de imagem por raios X do calcâneo, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204040086",
+      "nome": "Radiografia de dedos da mão",
+      "apelidos": [
+        "mão",
+        "dedos da mão",
+        "rx mão",
+        "raio x mão",
+        "rx dedos da mão",
+        "raio x dedos da mão"
+      ],
+      "descricao": "Exame de imagem por raios X dos dedos da mão, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204040116",
+      "nome": "Radiografia de ombro",
+      "apelidos": [
+        "ombro",
+        "rx ombro",
+        "raio x ombro"
+      ],
+      "descricao": "Exame de imagem por raios X do ombro, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204040124",
+      "nome": "Radiografia de punho",
+      "apelidos": [
+        "punho",
+        "rx punho",
+        "raio x punho"
+      ],
+      "descricao": "Exame de imagem por raios X do punho, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204060095",
+      "nome": "Radiografia de bacia",
+      "apelidos": [
+        "bacia",
+        "rx bacia",
+        "raio x bacia"
+      ],
+      "descricao": "Exame de imagem por raios X da bacia, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204060060",
+      "nome": "Radiografia de fêmur",
+      "apelidos": [
+        "fêmur",
+        "rx fêmur",
+        "raio x fêmur"
+      ],
+      "descricao": "Exame de imagem por raios X do fêmur, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204060117",
+      "nome": "Radiografia de coxa",
+      "apelidos": [
+        "coxa",
+        "rx coxa",
+        "raio x coxa"
+      ],
+      "descricao": "Exame de imagem por raios X da coxa, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204060133",
+      "nome": "Radiografia de joelho",
+      "apelidos": [
+        "joelho",
+        "rx joelho",
+        "raio x joelho"
+      ],
+      "descricao": "Exame de imagem por raios X do joelho, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204060125",
+      "nome": "Radiografia de joelho (AP + lateral)",
+      "apelidos": [
+        "joelho ap + lateral",
+        "joelho ap e lateral",
+        "rx joelho ap lateral"
+      ],
+      "descricao": "Exame de imagem por raios X do joelho nas incidências AP e lateral, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204060168",
+      "nome": "Radiografia de perna",
+      "apelidos": [
+        "perna",
+        "rx perna",
+        "raio x perna"
+      ],
+      "descricao": "Exame de imagem por raios X da perna, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204060087",
+      "nome": "Radiografia de articulação tíbio-társica (tornozelo)",
+      "apelidos": [
+        "tornozelo",
+        "tíbio-társica",
+        "tibio-tarsica",
+        "radiograma de tíbio-társica",
+        "rx tornozelo",
+        "raio x tornozelo"
+      ],
+      "descricao": "Exame de imagem por raios X do tornozelo (articulação tíbio-társica), usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204060150",
+      "nome": "Radiografia de pé",
+      "apelidos": [
+        "pé",
+        "rx pé",
+        "raio x pé"
+      ],
+      "descricao": "Exame de imagem por raios X do pé, usado para avaliar fraturas, luxações e outras alterações ósseas e articulares.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204010080",
+      "nome": "Radiografia de crânio (PA + lateral)",
+      "apelidos": [
+        "crânio",
+        "crânio pa + lateral",
+        "rx crânio",
+        "raio x crânio"
+      ],
+      "descricao": "Exame de imagem por raios X do crânio nas incidências PA e lateral, usado para avaliar traumas e alterações dos ossos da região.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204010071",
+      "nome": "Radiografia de crânio (PA + lateral + oblíqua)",
+      "apelidos": [
+        "crânio pa + lateral + oblíqua",
+        "crânio pa lat obli"
+      ],
+      "descricao": "Exame de imagem por raios X do crânio nas incidências PA, lateral e oblíqua, usado para avaliar traumas e alterações dos ossos da região.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204010144",
+      "nome": "Radiografia de face",
+      "apelidos": [
+        "face",
+        "rx face",
+        "raio x face"
+      ],
+      "descricao": "Exame de imagem por raios X da face, usado para avaliar traumas e alterações dos ossos da região.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204010055",
+      "nome": "Radiografia de articulação têmporo-mandibular bilateral",
+      "apelidos": [
+        "atm",
+        "atm bilateral",
+        "articulação temporomandibular",
+        "mandíbula",
+        "rx mandíbula",
+        "raio x mandíbula"
+      ],
+      "descricao": "Exame de imagem por raios X das articulações têmporo-mandibulares (ATM), dos dois lados, usado para avaliar alterações da articulação da mandíbula.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204020034",
+      "nome": "Radiografia de coluna cervical",
+      "apelidos": [
+        "coluna cervical",
+        "rx coluna cervical",
+        "raio x coluna cervical"
+      ],
+      "descricao": "Exame de imagem por raios X da coluna cervical, usado para avaliar alinhamento, fraturas e alterações das vértebras.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204020107",
+      "nome": "Radiografia de coluna tóraco-lombar",
+      "apelidos": [
+        "coluna tóraco-lombar",
+        "rx coluna tóraco-lombar",
+        "raio x coluna tóraco-lombar"
+      ],
+      "descricao": "Exame de imagem por raios X da coluna tóraco-lombar, usado para avaliar alinhamento, fraturas e alterações das vértebras.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204020069",
+      "nome": "Radiografia de coluna lombo-sacra",
+      "apelidos": [
+        "coluna lombo-sacra",
+        "rx coluna lombo-sacra",
+        "raio x coluna lombo-sacra"
+      ],
+      "descricao": "Exame de imagem por raios X da coluna lombo-sacra, usado para avaliar alinhamento, fraturas e alterações das vértebras.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204020093",
+      "nome": "Radiografia de coluna torácica (AP + lateral)",
+      "apelidos": [
+        "coluna torácica",
+        "rx coluna torácica",
+        "raio x coluna torácica"
+      ],
+      "descricao": "Exame de imagem por raios X da coluna torácica nas incidências AP e lateral, usado para avaliar alinhamento, fraturas e alterações das vértebras.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204030170",
+      "nome": "Radiografia de tórax (AP/PA)",
+      "apelidos": [
+        "tórax ap",
+        "tórax pa",
+        "tórax ap (pa)",
+        "rx tórax",
+        "raio x tórax"
+      ],
+      "descricao": "Exame de imagem por raios X do tórax na incidência AP ou PA, usado para avaliar pulmões, coração e demais estruturas do tórax.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204030153",
+      "nome": "Radiografia de tórax (PA e perfil)",
+      "apelidos": [
+        "tórax ap e perfil",
+        "rx tórax perfil",
+        "tórax pa e perfil"
+      ],
+      "descricao": "Exame de imagem por raios X do tórax nas incidências PA e perfil, usado para avaliar pulmões, coração e demais estruturas do tórax.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204050138",
+      "nome": "Radiografia de abdômen simples (AP)",
+      "apelidos": [
+        "abdômen simples",
+        "abdomen simples ap",
+        "rx abdômen",
+        "raio x abdômen"
+      ],
+      "descricao": "Exame de imagem por raios X do abdômen na incidência AP, usado para avaliar gases, alças intestinais e outras alterações abdominais.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0204050111",
+      "nome": "Radiografia de abdômen (AP + lateral)",
+      "apelidos": [
+        "abdômen ap + lateral",
+        "abdomen ap e lateral"
+      ],
+      "descricao": "Exame de imagem por raios X do abdômen nas incidências AP e lateral, usado para avaliar gases, alças intestinais e outras alterações abdominais.",
+      "tipo": "Radiografia",
+      "setor_produtor": "52",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "valor_final": 0
+    }
+  ]
+}

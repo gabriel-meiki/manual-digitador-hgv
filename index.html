@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buscador de Procedimentos — HGV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1>Buscador de Procedimentos</h1>
+      <div class="search-row">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="8.5" cy="8.5" r="6" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M17 17L13.5 13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <input
+          id="search"
+          type="text"
+          placeholder="Busque por código, nome ou apelido do procedimento"
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <button id="clear-btn" class="clear-btn" type="button" aria-label="Limpar busca" hidden>&times;</button>
+      </div>
+      <select id="tipo-filter" class="tipo-filter" aria-label="Filtrar por tipo de exame">
+        <option value="">Todos os tipos</option>
+      </select>
+      </div>
+      <p id="status-line" class="status-line" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main id="content" class="content">
+    <p class="loading">Carregando procedimentos…</p>
+  </main>
+
+  <dialog id="info-modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <div class="modal-heading">
+        <span id="modal-tipo" class="tipo-chip"></span>
+        <h2 id="modal-title" class="modal-title"></h2>
+        <p class="modal-codigo">Código <span id="modal-codigo"></span></p>
+      </div>
+      <button id="modal-close" class="modal-close" type="button" aria-label="Fechar">&times;</button>
+    </div>
+    <div class="modal-body">
+      <h3 class="modal-subtitle">Descrição</h3>
+      <p id="modal-descricao" class="modal-descricao"></p>
+      <p id="modal-obs" class="modal-obs" hidden></p>
+    </div>
+  </dialog>
+
+  <footer class="footer">
+    <p>Fonte de dados: <code id="source-file">procedimentos-laboratorio.json</code></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
