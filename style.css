@@ -546,3 +546,86 @@ mark{
   .search-row{ flex-direction: column; }
   .tipo-filter{ width: 100%; }
 }
+
+/* ============================================================
+   Copiar código / valor pendente
+   ============================================================ */
+.codigo-wrap{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-copy{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--ink-faint);
+  cursor: pointer;
+  vertical-align: middle;
+  transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+.btn-copy:hover{
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border-color: var(--border);
+}
+.btn-copy.copiado{
+  background: #e6f4ec;
+  color: #1d7a46;
+  border-color: #b9dfc8;
+}
+.btn-copy.erro{
+  background: var(--warn-soft);
+  color: var(--warn);
+  border-color: var(--warn-border);
+}
+
+.valor-pendente{
+  font-family: var(--sans);
+  font-style: italic;
+  font-size: 12.5px;
+  color: var(--ink-faint);
+}
+
+/* ============================================================
+   Prestador, CBO e instrução especial
+   ============================================================ */
+.prestador-num{ font-family: var(--mono); }
+.prestador-desc{
+  display: block;
+  margin-top: 2px;
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--ink-soft);
+  white-space: normal;
+}
+.cbo-tag{
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--warn-soft);
+  border: 1px solid var(--warn-border);
+  color: var(--warn);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.modal-especial{
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+.modal-especial .modal-subtitle{ color: var(--accent-ink); }
+.modal-especial p{ margin: 0; font-size: 14px; line-height: 1.55; }

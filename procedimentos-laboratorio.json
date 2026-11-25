@@ -1,13 +1,18 @@
 {
-  "versao": "0.5",
-  "atualizado_em": "2026-09-17",
+  "versao": "0.8",
+  "atualizado_em": "2026-11-19",
   "regras": {
     "setor_solicitante": {
       "especialidade_medica_prontuario": "Usar a especialidade médica registrada no prontuário do paciente."
     },
     "setores": {
       "47": "Laboratório do hospital",
-      "52": "Raio X"
+      "52": "Raio X",
+      "50": "Tomografia",
+      "51": "Ultrassonografia"
+    },
+    "setor_produtor": {
+      "especialidade_medica_prontuario": "Usar a especialidade médica registrada no prontuário do paciente."
     }
   },
   "procedimentos": [
@@ -1504,6 +1509,833 @@
       "setor_solicitante_regra": "especialidade_medica_prontuario",
       "prestador": 1,
       "valor_final": 0
+    },
+    {
+      "codigo": "0205020038",
+      "nome": "Ultrassonografia de abdômen superior",
+      "apelidos": [
+        "abdômen superior",
+        "usg abdômen superior",
+        "ultrassom abdômen superior"
+      ],
+      "descricao": "Exame de imagem por ultrassom do abdômen superior, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2
+    },
+    {
+      "codigo": "0205020046",
+      "nome": "Ultrassonografia de abdômen total",
+      "apelidos": [
+        "abdômen total",
+        "usg abdômen total",
+        "ultrassom abdômen total"
+      ],
+      "descricao": "Exame de imagem por ultrassom do abdômen total, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 37.95
+    },
+    {
+      "codigo": "0205020054",
+      "nome": "Ultrassonografia de aparelho urinário",
+      "apelidos": [
+        "aparelho urinário",
+        "via urinária",
+        "usg via urinária",
+        "usg aparelho urinário",
+        "ultrassom urinário"
+      ],
+      "descricao": "Exame de imagem por ultrassom do aparelho urinário (rins, ureteres e bexiga), sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2
+    },
+    {
+      "codigo": "0205020062",
+      "nome": "Ultrassonografia de articulações",
+      "apelidos": [
+        "articulação",
+        "articulações",
+        "usg articulação",
+        "usg mão",
+        "usg punho",
+        "usg coxa",
+        "ultrassom articulação",
+        "usg joelho",
+        "ultrassom joelho"
+      ],
+      "descricao": "Exame de imagem por ultrassom de articulações, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2,
+      "observacao": "Também usado para USG de mão, punho, coxa e joelho (articulações)."
+    },
+    {
+      "codigo": "0205020070",
+      "nome": "Ultrassonografia de bolsa escrotal",
+      "apelidos": [
+        "bolsa escrotal",
+        "usg bolsa escrotal",
+        "ultrassom bolsa escrotal"
+      ],
+      "descricao": "Exame de imagem por ultrassom da bolsa escrotal, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2
+    },
+    {
+      "codigo": "0205020097",
+      "nome": "Ultrassonografia mamária",
+      "apelidos": [
+        "mama",
+        "mamas",
+        "usg mama",
+        "ultrassom mama",
+        "usg mamária"
+      ],
+      "descricao": "Exame de imagem por ultrassom das mamas, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2
+    },
+    {
+      "codigo": "0205020119",
+      "nome": "Ultrassonografia de próstata",
+      "apelidos": [
+        "próstata",
+        "usg próstata",
+        "ultrassom próstata"
+      ],
+      "descricao": "Exame de imagem por ultrassom da próstata, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2
+    },
+    {
+      "codigo": "0205020127",
+      "nome": "Ultrassonografia de tireoide",
+      "apelidos": [
+        "tireoide",
+        "usg tireoide",
+        "ultrassom tireoide"
+      ],
+      "descricao": "Exame de imagem por ultrassom da tireoide, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2
+    },
+    {
+      "codigo": "0205020135",
+      "nome": "Ultrassonografia de tórax",
+      "apelidos": [
+        "tórax",
+        "usg tórax",
+        "ultrassom tórax"
+      ],
+      "descricao": "Exame de imagem por ultrassom do tórax, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2
+    },
+    {
+      "codigo": "0205020160",
+      "nome": "Ultrassonografia pélvica (feminina)",
+      "apelidos": [
+        "pélvica",
+        "pélvica feminina",
+        "usg pélvica",
+        "ultrassom pélvico"
+      ],
+      "descricao": "Exame de imagem por ultrassom da pelve feminina, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2
+    },
+    {
+      "codigo": "0205020186",
+      "nome": "Ultrassonografia transvaginal",
+      "apelidos": [
+        "transvaginal",
+        "usg transvaginal",
+        "ultrassom transvaginal"
+      ],
+      "descricao": "Exame de imagem por ultrassom por via transvaginal, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 24.2
+    },
+    {
+      "codigo": "0205010040",
+      "nome": "Ultrassonografia Doppler colorido de vasos",
+      "apelidos": [
+        "doppler",
+        "doppler colorido",
+        "usg doppler",
+        "ultrassom doppler"
+      ],
+      "descricao": "Exame de imagem por ultrassom com Doppler colorido, que avalia o fluxo de sangue nos vasos, sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": "51",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 39.6
+    },
+    {
+      "codigo": "0205010032",
+      "nome": "Ecocardiografia transtorácica",
+      "apelidos": [
+        "eco",
+        "ecocardiograma",
+        "eco transtorácico",
+        "eco trans-torácico"
+      ],
+      "descricao": "Exame de imagem por ultrassom do coração por via transtorácica (ecocardiograma), sem radiação, usado para avaliar estruturas e investigar alterações da região.",
+      "tipo": "Ultrassonografia",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 67.86,
+      "observacao": "Na planilha, a coluna Setor produtor dizia 51, mas a coluna de digitação dizia 'especialidade médica'. Foi usada a especialidade do prontuário; confirmar.",
+      "conferir_sigtap": true
+    },
+    {
+      "codigo": "0206010079",
+      "nome": "Tomografia computadorizada de crânio",
+      "apelidos": [
+        "crânio",
+        "tc crânio",
+        "tomografia crânio"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada do crânio, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 97.44
+    },
+    {
+      "codigo": "0206010060",
+      "nome": "Tomografia computadorizada de sela túrcica",
+      "apelidos": [
+        "sela túrcica",
+        "tc sela túrcica",
+        "tomografia sela túrcica"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada da sela túrcica, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 97.44
+    },
+    {
+      "codigo": "0206010044",
+      "nome": "Tomografia computadorizada de face",
+      "apelidos": [
+        "face",
+        "tc face",
+        "tomografia face"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada da face, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 86.75
+    },
+    {
+      "codigo": "0206010052",
+      "nome": "Tomografia computadorizada de pescoço",
+      "apelidos": [
+        "pescoço",
+        "tc pescoço",
+        "tomografia pescoço"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada do pescoço, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 86.75
+    },
+    {
+      "codigo": "0206010010",
+      "nome": "Tomografia computadorizada de coluna cervical",
+      "apelidos": [
+        "coluna cervical",
+        "tc coluna cervical",
+        "tomografia coluna cervical"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada da coluna cervical, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 86.75
+    },
+    {
+      "codigo": "0206010036",
+      "nome": "Tomografia computadorizada de coluna torácica",
+      "apelidos": [
+        "coluna torácica",
+        "tc coluna torácica",
+        "tomografia coluna torácica"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada da coluna torácica, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 86.76
+    },
+    {
+      "codigo": "0206010028",
+      "nome": "Tomografia computadorizada de coluna lombo-sacra",
+      "apelidos": [
+        "coluna lombo-sacra",
+        "tc coluna lombo-sacra",
+        "tomografia coluna lombo-sacra"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada da coluna lombo-sacra, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 101.1
+    },
+    {
+      "codigo": "0206010087",
+      "nome": "Tomomielografia computadorizada",
+      "apelidos": [
+        "tomomielografia",
+        "tomomielografia computadorizada",
+        "mielotomografia",
+        "tc mielografia"
+      ],
+      "descricao": "Exame de imagem que combina a tomografia computadorizada com a injeção de contraste no canal da coluna (mielografia), usado para avaliar a medula espinhal e as raízes nervosas.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 138.63
+    },
+    {
+      "codigo": "0206020031",
+      "nome": "Tomografia computadorizada de tórax",
+      "apelidos": [
+        "tórax",
+        "tc tórax",
+        "tomografia tórax"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada do tórax, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 136.41
+    },
+    {
+      "codigo": "0206020040",
+      "nome": "Tomografia computadorizada de pulmão",
+      "apelidos": [
+        "pulmão",
+        "tc pulmão",
+        "tomografia pulmão"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada dos pulmões, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 136.41
+    },
+    {
+      "codigo": "0206030010",
+      "nome": "Tomografia computadorizada de abdômen superior",
+      "apelidos": [
+        "abdômen superior",
+        "tc abdômen superior",
+        "tomografia abdômen superior"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada do abdômen superior, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 138.63
+    },
+    {
+      "codigo": "0206030037",
+      "nome": "Tomografia computadorizada de pelve (bacia/abdômen inferior)",
+      "apelidos": [
+        "pelve",
+        "bacia",
+        "abdômen inferior",
+        "tc pelve",
+        "tomografia pelve"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada da pelve (bacia e abdômen inferior), que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 138.63
+    },
+    {
+      "codigo": "0206020023",
+      "nome": "Tomografia computadorizada de segmentos apendiculares",
+      "apelidos": [
+        "segmentos apendiculares",
+        "seg. apendiculares",
+        "tc segmentos apendiculares"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada de segmentos apendiculares (ossos longos dos membros), que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 86.75
+    },
+    {
+      "codigo": "0206020015",
+      "nome": "Tomografia computadorizada de articulações de membros superiores",
+      "apelidos": [
+        "articulações mmss",
+        "membros superiores",
+        "membros sup",
+        "tc membros superiores"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada das articulações dos membros superiores, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 86.75
+    },
+    {
+      "codigo": "0206030029",
+      "nome": "Tomografia computadorizada de articulações de membros inferiores",
+      "apelidos": [
+        "articulações mmii",
+        "membros inferiores",
+        "memb inferiores",
+        "tc membros inferiores"
+      ],
+      "descricao": "Exame de imagem por tomografia computadorizada das articulações dos membros inferiores, que gera cortes detalhados da região, usado para investigar traumas, tumores, infecções e outras alterações.",
+      "tipo": "Tomografia",
+      "setor_produtor": "50",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 86.75
+    },
+    {
+      "codigo": "0305010042",
+      "nome": "Hemodiálise",
+      "apelidos": [
+        "hemodiálise"
+      ],
+      "descricao": "Procedimento em que o sangue é filtrado por uma máquina para remover toxinas e excesso de líquidos, usado em pacientes com insuficiência renal.",
+      "tipo": "Procedimento médico",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 279,
+      "prestador_descricao": "Nefrologista",
+      "cbo_obrigatorio": true,
+      "valor_final": 265.41,
+      "descricao_especial": "Este código precisa ser digitado junto com o código CDL (ao clicar duas vezes é possível adicioná-lo). É preciso verificar se a conta foi faturada com o CDL ou se ele já veio: se já veio com o CDL, não precisa digitar; caso esteja faturado, coloca-se o CDL.",
+      "observacao": "A planilha informa dois códigos para hemodiálise: 0305010042 ou 0305010131. Este é o 0305010042; o outro é 0305010131."
+    },
+    {
+      "codigo": "0305010131",
+      "nome": "Hemodiálise",
+      "apelidos": [
+        "hemodiálise"
+      ],
+      "descricao": "Procedimento em que o sangue é filtrado por uma máquina para remover toxinas e excesso de líquidos, usado em pacientes com insuficiência renal.",
+      "tipo": "Procedimento médico",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 279,
+      "prestador_descricao": "Nefrologista",
+      "cbo_obrigatorio": true,
+      "valor_final": 265.41,
+      "descricao_especial": "Este código precisa ser digitado junto com o código CDL (ao clicar duas vezes é possível adicioná-lo). É preciso verificar se a conta foi faturada com o CDL ou se ele já veio: se já veio com o CDL, não precisa digitar; caso esteja faturado, coloca-se o CDL.",
+      "observacao": "A planilha informa dois códigos para hemodiálise: 0305010042 ou 0305010131. Este é o 0305010131; o outro é 0305010042."
+    },
+    {
+      "codigo": "0418010056",
+      "nome": "Cateter duplo lúmen na IRA (inclui o cateter)",
+      "apelidos": [
+        "CDL",
+        "implante de cateter duplo lúmen na IRA"
+      ],
+      "descricao": "Implante de cateter de duplo lúmen em veia calibrosa, usado como acesso para hemodiálise em pacientes com insuficiência renal aguda (IRA), incluindo o cateter.",
+      "tipo": "Procedimento médico",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 279,
+      "prestador_descricao": "Nefrologista",
+      "cbo_obrigatorio": true,
+      "valor_final": 163.89,
+      "descricao_especial": "Este código precisa ter a coluna 'procedimento relacionado' preenchida com o item hemodiálise.",
+      "observacao": "Na planilha, a coluna Prestador dizia 1, mas a coluna de digitação dizia 279 e o CBO está como obrigatório. Foi usado 279; confirmar.",
+      "conferir_sigtap": true
+    },
+    {
+      "codigo": "0301100055",
+      "nome": "Cateterismo vesical de demora",
+      "apelidos": [
+        "SVD"
+      ],
+      "descricao": "Passagem de uma sonda pela uretra até a bexiga, que permanece no local para drenar a urina de forma contínua.",
+      "tipo": "Procedimento de enfermagem",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0.0
+    },
+    {
+      "codigo": "0309060036",
+      "nome": "Instalação de cateter mono lúmen por punção",
+      "apelidos": [
+        "AVC"
+      ],
+      "descricao": "Instalação de cateter de um lúmen por punção, em geral em veia central (acesso venoso central), usado para administrar medicamentos e líquidos.",
+      "tipo": "Procedimento médico",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1253,
+      "prestador_descricao": "Cirurgião geral",
+      "cbo_obrigatorio": true,
+      "valor_final": 85.0,
+      "descricao_especial": "Este código precisa ser digitado junto com o código cateter venoso central mono lúmen (ao clicar duas vezes é possível adicioná-lo)."
+    },
+    {
+      "codigo": "0702050814",
+      "nome": "Cateter venoso central mono lúmen",
+      "apelidos": [
+        "cateter venoso central mono lumen"
+      ],
+      "descricao": "Cateter de um lúmen posicionado em veia central, usado para administrar medicamentos e líquidos.",
+      "tipo": "Procedimento médico",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0.0,
+      "descricao_especial": "Este código precisa ter a coluna 'procedimento relacionado' preenchida com o item hemodiálise. Também é preciso preencher os Dados da Nota (fornecedor, nota fiscal, lote, número de série, número ANVISA)."
+    },
+    {
+      "codigo": "0309010101",
+      "nome": "Sonda naso-enteral",
+      "apelidos": [
+        "SNE"
+      ],
+      "descricao": "Passagem de sonda pelo nariz até o intestino, usada para alimentação ou medicação quando a pessoa não consegue se alimentar pela boca.",
+      "tipo": "Procedimento de enfermagem",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 28.0,
+      "observacao": "Não consta na ficha de faturamento. Tipo definido provisoriamente como 'Procedimento de enfermagem'; confirmar.",
+      "conferir_sigtap": true
+    },
+    {
+      "codigo": "0301100179",
+      "nome": "Sondagem gástrica",
+      "apelidos": [
+        "SNG",
+        "sonda nasogástrica"
+      ],
+      "descricao": "Passagem de sonda pelo nariz ou pela boca até o estômago, usada para drenagem, alimentação ou administração de medicamentos.",
+      "tipo": "Procedimento de enfermagem",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0.0
+    },
+    {
+      "codigo": "0203020030",
+      "nome": "Histopatológico / anátomo-patológico por peça cirúrgica ou por biópsia",
+      "apelidos": [
+        "histopatológico"
+      ],
+      "descricao": "Exame em que o tecido retirado em cirurgia ou biópsia é analisado ao microscópio para diagnosticar doenças, como inflamações e tumores.",
+      "tipo": "Anatomopatológico",
+      "setor_produtor": "48",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 169,
+      "cbo_obrigatorio": true,
+      "valor_final": 40.78,
+      "descricao_especial": "Este código precisa ser digitado junto com o código BIOPSIA. O CBO precisa ser preenchido."
+    },
+    {
+      "codigo": "0201010372",
+      "nome": "Biópsia",
+      "apelidos": [
+        "biópsia"
+      ],
+      "descricao": "Coleta de um pequeno fragmento de tecido para análise em laboratório, usada no diagnóstico de diversas doenças.",
+      "tipo": "Biópsia",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 25.83,
+      "descricao_especial": "Para cada exame histopatológico, é exigida a mesma quantidade de biópsias.",
+      "observacao": "Na ficha de faturamento, este código também serve para biópsia de partes moles e teste de urease (pesquisa de H. pylori)."
+    },
+    {
+      "codigo": "0210010070",
+      "nome": "Arteriografia de membros",
+      "apelidos": [
+        "arteriografia de membro"
+      ],
+      "descricao": "Exame de imagem com contraste que avalia as artérias dos braços ou das pernas, usado na investigação de obstruções e outras alterações dos vasos.",
+      "tipo": "Procedimento médico",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 179.46
+    },
+    {
+      "codigo": "0214010058",
+      "nome": "Anti-HIV",
+      "apelidos": [
+        "anti hiv"
+      ],
+      "descricao": "Exame que detecta anticorpos contra o vírus HIV, usado na triagem e no diagnóstico da infecção.",
+      "tipo": "Laboratório",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 1.0,
+      "observacao": "Não consta na ficha de faturamento. Tipo definido provisoriamente como 'Laboratório'; confirmar. Valor informado na planilha: R$ 1,00. Confirmar.",
+      "conferir_sigtap": true
+    },
+    {
+      "codigo": "0401010015",
+      "nome": "Curativo grau II (com ou sem debridamento)",
+      "apelidos": [
+        "curativo grau II"
+      ],
+      "descricao": "Curativo em ferida de maior complexidade, com ou sem remoção de tecido desvitalizado (debridamento).",
+      "tipo": "Procedimento de enfermagem",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 3068,
+      "prestador_descricao": "Enfermeiro(a)",
+      "cbo_obrigatorio": true,
+      "valor_final": 32.4,
+      "descricao_especial": "É preciso preencher o prestador como enfermeiro e o CBO também. Às vezes o item já vem pré-digitado, por isso deve-se verificar no prontuário físico a quantidade real, para não contabilizar curativos desse tipo que não foram feitos."
+    },
+    {
+      "codigo": "0303090227",
+      "nome": "Imobilização MS",
+      "apelidos": [
+        "imobilização de membro superior"
+      ],
+      "descricao": "Imobilização do membro superior (por tala ou gesso, por exemplo), usada em fraturas, entorses e outras lesões.",
+      "tipo": "Procedimento médico",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0.0
+    },
+    {
+      "codigo": "0303090200",
+      "nome": "Imobilização MI",
+      "apelidos": [
+        "imobilização de membro inferior"
+      ],
+      "descricao": "Imobilização do membro inferior (por tala ou gesso, por exemplo), usada em fraturas, entorses e outras lesões.",
+      "tipo": "Procedimento médico",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0.0
+    },
+    {
+      "codigo": "0802010083",
+      "nome": "Diária de UTI adulto (tipo II), sala vermelha ou sala amarela",
+      "apelidos": [
+        "diária UTI"
+      ],
+      "descricao": "Diária de internação em unidade de terapia intensiva adulto (tipo II), para pacientes graves que precisam de monitoramento e cuidados contínuos.",
+      "tipo": "Diária",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 600.0,
+      "descricao_especial": "Primeiro se digita este código, depois se clica no botão UTI, seleciona-se o mês e, no quadrado ao lado, preenche-se a quantidade de dias que a pessoa passou na UTI naquele mês. É possível colocar mais de um mês neste código (exemplo: janeiro 2 e fevereiro 5). Depois de preencher os meses e os dias, salva-se: o sistema calcula automaticamente a quantidade de dias de UTI, os dias de acompanhante e as diárias normais no hospital."
+    },
+    {
+      "codigo": "0209010010",
+      "nome": "Colangiopancreatografia retrógrada (via endoscópica)",
+      "apelidos": [
+        "CPRE"
+      ],
+      "descricao": "Exame endoscópico com contraste que avalia as vias biliares e o pâncreas, usado para diagnosticar e tratar obstruções.",
+      "tipo": "Endoscopia",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 90.68
+    },
+    {
+      "codigo": "0301100276",
+      "nome": "Curativo especial",
+      "apelidos": [
+        "ioban",
+        "curativo especial"
+      ],
+      "descricao": "Curativo com material especial (por exemplo, o Ioban), usado em feridas e incisões.",
+      "tipo": "Procedimento de enfermagem",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0.0
+    },
+    {
+      "codigo": "0301100284",
+      "nome": "Curativo simples",
+      "apelidos": [
+        "curativo simples"
+      ],
+      "descricao": "Curativo comum em ferida ou incisão, para proteção, limpeza e acompanhamento da cicatrização.",
+      "tipo": "Procedimento de enfermagem",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0.0
     }
   ]
 }

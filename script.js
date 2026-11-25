@@ -8,10 +8,19 @@ const JSON_PATH = "./procedimentos-laboratorio.json";
 // título que aparece acima de cada uma. Tipos que existirem no JSON
 // mas não estiverem listados aqui aparecem depois, em ordem alfabética,
 // com um título gerado automaticamente.
-const GROUP_ORDER = ["Laboratório", "Radiografia", "Tomografia", "Ultrassonografia"];
+const GROUP_ORDER = [
+  "Laboratório", "Radiografia", "Tomografia", "Ultrassonografia", "Endoscopia",
+  "Anatomopatológico", "Biópsia", "Procedimento médico", "Procedimento de enfermagem", "Diária",
+];
 const GROUP_TITLES = {
   "Laboratório": "Exames de Laboratório",
   "Radiografia": "Exames Raio X",
+  "Endoscopia": "Exames de Endoscopia",
+  "Anatomopatológico": "Exames Anatomopatológicos",
+  "Biópsia": "Biópsias",
+  "Procedimento médico": "Procedimentos Médicos",
+  "Procedimento de enfermagem": "Procedimentos de Enfermagem",
+  "Diária": "Diárias",
   "Tomografia": "Exames de Tomografia",
   "Ultrassonografia": "Exames de Ultrassonografia (USG)",
 };
@@ -23,7 +32,7 @@ const DEBOUNCE_MS = 120;
 // ============================================================
 
 let PROCEDIMENTOS = [];
-let REGRAS = { setor_solicitante: {}, setores: {} };
+let REGRAS = { setor_produtor: {}, setor_solicitante: {}, setores: {} };
 let filtroTipo = ""; // "" = todos os tipos
 
 const els = {
@@ -37,8 +46,11 @@ const els = {
   modalTipo: document.getElementById("modal-tipo"),
   modalTitle: document.getElementById("modal-title"),
   modalCodigo: document.getElementById("modal-codigo"),
+  modalCopy: document.getElementById("modal-copy"),
   modalDescricao: document.getElementById("modal-descricao"),
   modalObs: document.getElementById("modal-obs"),
+  modalEspecial: document.getElementById("modal-especial"),
+  modalEspecialTexto: document.getElementById("modal-especial-texto"),
   modalClose: document.getElementById("modal-close"),
 };
 
@@ -92,7 +104,7 @@ function highlight(text, rawQuery) {
 }
 
 function formatCurrencyBRL(value) {
-  if (typeof value !== "number") return "—";
+  if (typeof value !== "number") return '<span class="valor-pendente">A definir</span>';
   return value.toLocaleString("pt-BR", {
     style: "currency",
     currency: "BRL",
@@ -119,6 +131,7 @@ async function loadData() {
 
     PROCEDIMENTOS = Array.isArray(data.procedimentos) ? data.procedimentos : [];
     REGRAS = {
+      setor_produtor: data.regras?.setor_produtor || {},
       setor_solicitante: data.regras?.setor_solicitante || {},
       setores: data.regras?.setores || {},
     };
@@ -270,9 +283,23 @@ function renderDefaultView() {
 
 function renderSetorProdutor(item) {
   const codigo = item.setor_produtor;
-  if (!codigo) return "—";
+  if (!codigo) {
+    const regraTexto = REGRAS.setor_produtor?.[item.setor_produtor_regra];
+    return regraTexto ? `<span class="setor-regra">${escapeHtml(regraTexto)}</span>` : "—";
+  }
   const nomeSetor = REGRAS.setores?.[codigo];
   return nomeSetor ? `${escapeHtml(codigo)} — ${escapeHtml(nomeSetor)}` : escapeHtml(codigo);
+}
+
+function renderPrestador(item) {
+  if (item.prestador === undefined || item.prestador === null) return "—";
+  const desc = item.prestador_descricao
+    ? `<span class="prestador-desc">${escapeHtml(item.prestador_descricao)}</span>`
+    : "";
+  const cbo = item.cbo_obrigatorio
+    ? `<span class="cbo-tag" title="É obrigatório preencher o CBO">CBO</span>`
+    : "";
+  return `<span class="prestador-num">${escapeHtml(item.prestador)}</span>${cbo}${desc}`;
 }
 
 function renderSetorSolicitante(item) {
@@ -281,6 +308,55 @@ function renderSetorSolicitante(item) {
   if (regraTexto) return `<span class="setor-regra">${escapeHtml(regraTexto)}</span>`;
   return "—";
 }
+
+// ------------------------------------------------------------
+// Botão "copiar código"
+// ------------------------------------------------------------
+const ICON_COPY = `<svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="1.8" stroke="currentColor" stroke-width="1.6"/><path d="M13 7V5.8A1.8 1.8 0 0 0 11.2 4H5.8A1.8 1.8 0 0 0 4 5.8v5.4A1.8 1.8 0 0 0 5.8 13H7" stroke="currentColor" stroke-width="1.6"/></svg>`;
+const ICON_CHECK = `<svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true"><path d="M4.5 10.5l3.8 3.8 7.2-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+function copyButtonHtml(codigo) {
+  return `<button type="button" class="btn-copy" data-copy="${escapeHtml(codigo)}" title="Copiar código" aria-label="Copiar código ${escapeHtml(codigo)}">${ICON_COPY}</button>`;
+}
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch (_) {
+    // Plano B para navegadores/contextos sem a API de área de transferência.
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (_) {
+      return false;
+    }
+  }
+}
+
+document.addEventListener("click", async (e) => {
+  const btn = e.target.closest(".btn-copy");
+  if (!btn) return;
+  const ok = await copyText(btn.dataset.copy);
+  btn.classList.toggle("copiado", ok);
+  btn.classList.toggle("erro", !ok);
+  btn.innerHTML = ok ? ICON_CHECK : ICON_COPY;
+  btn.title = ok ? "Código copiado!" : "Não foi possível copiar";
+  clearTimeout(btn._t);
+  btn._t = setTimeout(() => {
+    btn.classList.remove("copiado", "erro");
+    btn.innerHTML = ICON_COPY;
+    btn.title = "Copiar código";
+  }, 1500);
+});
 
 function buildTable(items, rawQuery) {
   const rows = items
@@ -299,7 +375,12 @@ function buildTable(items, rawQuery) {
 
       return `
         <tr data-codigo="${escapeHtml(item.codigo)}">
-          <td class="col-codigo">${highlight(item.codigo, rawQuery)}</td>
+          <td class="col-codigo">
+            <span class="codigo-wrap">
+              <span class="codigo-texto">${highlight(item.codigo, rawQuery)}</span>
+              ${copyButtonHtml(item.codigo)}
+            </span>
+          </td>
           <td class="col-nome">
             <span class="nome-principal">${highlight(item.nome, rawQuery)}</span>${badge}
             ${obs}
@@ -307,7 +388,7 @@ function buildTable(items, rawQuery) {
           <td class="col-apelidos">${apelidos || "—"}</td>
           <td class="col-setor">${renderSetorProdutor(item)}</td>
           <td class="col-setor">${renderSetorSolicitante(item)}</td>
-          <td class="col-prestador">${item.prestador ?? "—"}</td>
+          <td class="col-prestador">${renderPrestador(item)}</td>
           <td class="col-valor">${formatCurrencyBRL(item.valor_final)}</td>
           <td class="col-acao"><button type="button" class="btn-info">Visualizar informações</button></td>
         </tr>`;
@@ -361,6 +442,7 @@ function openModal(codigo) {
   els.modalTipo.textContent = item.tipo || "";
   els.modalTitle.textContent = item.nome;
   els.modalCodigo.textContent = item.codigo;
+  els.modalCopy.dataset.copy = item.codigo;
 
   if (item.descricao) {
     els.modalDescricao.textContent = item.descricao;
@@ -368,6 +450,13 @@ function openModal(codigo) {
   } else {
     els.modalDescricao.textContent = "Descrição não cadastrada para este procedimento.";
     els.modalDescricao.classList.add("vazio");
+  }
+
+  if (item.descricao_especial) {
+    els.modalEspecialTexto.textContent = item.descricao_especial;
+    els.modalEspecial.hidden = false;
+  } else {
+    els.modalEspecial.hidden = true;
   }
 
   if (item.observacao) {
