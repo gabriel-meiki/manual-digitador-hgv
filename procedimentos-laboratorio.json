@@ -2051,7 +2051,8 @@
       "nome": "Cateter duplo lúmen na IRA (inclui o cateter)",
       "apelidos": [
         "CDL",
-        "implante de cateter duplo lúmen na IRA"
+        "implante de cateter duplo lúmen na IRA",
+        "cateter de hemodiálise"
       ],
       "descricao": "Implante de cateter de duplo lúmen em veia calibrosa, usado como acesso para hemodiálise em pacientes com insuficiência renal aguda (IRA), incluindo o cateter.",
       "tipo": "Procedimento médico",
@@ -2105,7 +2106,8 @@
       "codigo": "0702050814",
       "nome": "Cateter venoso central mono lúmen",
       "apelidos": [
-        "cateter venoso central mono lumen"
+        "cateter venoso central mono lumen",
+        "avc"
       ],
       "descricao": "Cateter de um lúmen posicionado em veia central, usado para administrar medicamentos e líquidos.",
       "tipo": "Procedimento médico",
