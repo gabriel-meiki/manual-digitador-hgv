@@ -1,6 +1,6 @@
 {
   "versao": "0.8",
-  "atualizado_em": "2026-11-19",
+  "atualizado_em": "2026-12-02",
   "regras": {
     "setor_solicitante": {
       "especialidade_medica_prontuario": "Usar a especialidade médica registrada no prontuário do paciente."
@@ -13,6 +13,15 @@
     },
     "setor_produtor": {
       "especialidade_medica_prontuario": "Usar a especialidade médica registrada no prontuário do paciente."
+    },
+    "regras_transfusao": {
+      "descricao": "Para cada unidade transfundida de concentrado de hemácias, plasma ou plaquetas, lançar também 1 unidade de cada exame pré-transfusional abaixo.",
+      "procedimentos_relacionados": {
+        "prova_pre_transfusional_I": "0212010026",
+        "prova_pre_transfusional_II": "0212010034",
+        "grupo_sanguineo_ABO_direto_e_reverso": "0202120023"
+      },
+      "quantidade": "A quantidade de cada um dos três exames deve ser igual à soma das unidades de concentrado de hemácias, plasma e plaquetas transfundidas."
     }
   },
   "procedimentos": [
@@ -2338,6 +2347,262 @@
       "prestador": 1,
       "cbo_obrigatorio": false,
       "valor_final": 0.0
+    },
+    {
+      "codigo": "0302040013",
+      "nome": "Atendimento fisioterapêutico em paciente com distúrbio respiratório, 1 a 20 sessões (dias 1 a 10 do mês)",
+      "apelidos": [
+        "fisioterapia respiratória",
+        "fisioterapia respiratória 1 a 20",
+        "respiratória 1 a 20"
+      ],
+      "descricao": "Atendimento fisioterapêutico para tratamento de distúrbios respiratórios, referente à faixa de 1 a 20 sessões, nos dias 1 a 10 do mês.",
+      "tipo": "Fisioterapia",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1882,
+      "cbo_obrigatorio": true,
+      "valor_final": 6.35
+    },
+    {
+      "codigo": "0302040048",
+      "nome": "Atendimento fisioterapêutico em paciente com distúrbio respiratório, 21 a 40 sessões (dias 11 a 20 do mês)",
+      "apelidos": [
+        "fisioterapia respiratória 21 a 40",
+        "respiratória 21 a 40"
+      ],
+      "descricao": "Atendimento fisioterapêutico para tratamento de distúrbios respiratórios, referente à faixa de 21 a 40 sessões, nos dias 11 a 20 do mês.",
+      "tipo": "Fisioterapia",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1882,
+      "cbo_obrigatorio": true,
+      "valor_final": 6.35
+    },
+    {
+      "codigo": "0302040021",
+      "nome": "Atendimento fisioterapêutico em paciente com distúrbio respiratório, 41 a 60 sessões (dias 21 a 31 do mês)",
+      "apelidos": [
+        "fisioterapia respiratória 41 a 60",
+        "respiratória 41 a 60"
+      ],
+      "descricao": "Atendimento fisioterapêutico para tratamento de distúrbios respiratórios, referente à faixa de 41 a 60 sessões, nos dias 21 a 31 do mês.",
+      "tipo": "Fisioterapia",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1882,
+      "cbo_obrigatorio": true,
+      "valor_final": 4.67
+    },
+    {
+      "codigo": "0302060022",
+      "nome": "Atendimento fisioterapêutico em paciente com distúrbio neuro-cinético-funcional com complicações sistêmicas, 1 a 20 sessões (dias 1 a 10 do mês)",
+      "apelidos": [
+        "fisioterapia motora",
+        "fisioterapia motora 1 a 20",
+        "motora 1 a 20"
+      ],
+      "descricao": "Atendimento fisioterapêutico motor para paciente com distúrbio neuro-cinético-funcional com complicações sistêmicas, referente à faixa de 1 a 20 sessões, nos dias 1 a 10 do mês.",
+      "tipo": "Fisioterapia",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1882,
+      "cbo_obrigatorio": true,
+      "valor_final": 6.35
+    },
+    {
+      "codigo": "0302050019",
+      "nome": "Atendimento fisioterapêutico em paciente com distúrbio neuro-cinético-funcional com complicações sistêmicas, 21 a 40 sessões (dias 11 a 20 do mês)",
+      "apelidos": [
+        "fisioterapia motora 21 a 40",
+        "motora 21 a 40"
+      ],
+      "descricao": "Atendimento fisioterapêutico motor para paciente com distúrbio neuro-cinético-funcional com complicações sistêmicas, referente à faixa de 21 a 40 sessões, nos dias 11 a 20 do mês.",
+      "tipo": "Fisioterapia",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1882,
+      "cbo_obrigatorio": true,
+      "valor_final": 6.35
+    },
+    {
+      "codigo": "0302060030",
+      "nome": "Atendimento fisioterapêutico em paciente com distúrbio neuro-cinético-funcional com complicações sistêmicas, 41 a 60 sessões (dias 21 a 31 do mês)",
+      "apelidos": [
+        "fisioterapia motora 41 a 60",
+        "motora 41 a 60"
+      ],
+      "descricao": "Atendimento fisioterapêutico motor para paciente com distúrbio neuro-cinético-funcional com complicações sistêmicas, referente à faixa de 41 a 60 sessões, nos dias 21 a 31 do mês.",
+      "tipo": "Fisioterapia",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1882,
+      "cbo_obrigatorio": true,
+      "valor_final": 4.67
+    },
+    {
+      "codigo": "0214010015",
+      "nome": "Glicemia capilar",
+      "apelidos": [
+        "glicemia",
+        "hgt",
+        "dextro",
+        "glicemia capilar"
+      ],
+      "descricao": "Verificação da glicose no sangue por meio de amostra capilar, geralmente realizada com glicosímetro.",
+      "tipo": "Procedimento de enfermagem",
+      "setor_produtor": null,
+      "setor_produtor_regra": "especialidade_medica_prontuario",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0202020371",
+      "nome": "Dosagem de hematócrito",
+      "apelidos": [
+        "hematócrito",
+        "ht",
+        "hto"
+      ],
+      "descricao": "Exame laboratorial que mede a proporção do volume de glóbulos vermelhos em relação ao volume total do sangue.",
+      "tipo": "Laboratório",
+      "setor_produtor": "47",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0
+    },
+    {
+      "codigo": "0306020068",
+      "nome": "Transfusão de concentrado de hemácias",
+      "apelidos": [
+        "transfusão",
+        "transfusao",
+        "concentrado de hemácias",
+        "concentrado de hemacias",
+        "hemácias"
+      ],
+      "descricao": "Administração intravenosa de concentrado de hemácias para reposição de glóbulos vermelhos.",
+      "tipo": "Transfusão",
+      "setor_produtor": "70",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 17,
+      "cbo_obrigatorio": true,
+      "valor_final": 8.39,
+      "observacao": "Preencher o CBO do profissional responsável, conforme registro do atendimento."
+    },
+    {
+      "codigo": "0306020106",
+      "nome": "Transfusão de plasma",
+      "apelidos": [
+        "transfusão",
+        "transfusao",
+        "plasma",
+        "plasma fresco",
+        "plasma fresco congelado"
+      ],
+      "descricao": "Administração intravenosa de plasma para reposição de componentes plasmáticos.",
+      "tipo": "Transfusão",
+      "setor_produtor": "70",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 17,
+      "cbo_obrigatorio": true,
+      "valor_final": 8.39,
+      "observacao": "Preencher o CBO do profissional responsável, conforme registro do atendimento."
+    },
+    {
+      "codigo": "0306020076",
+      "nome": "Transfusão de concentrado de plaquetas",
+      "apelidos": [
+        "transfusão",
+        "transfusao",
+        "concentrado de plaquetas",
+        "plaquetas"
+      ],
+      "descricao": "Administração intravenosa de concentrado de plaquetas para reposição de plaquetas.",
+      "tipo": "Transfusão",
+      "setor_produtor": "70",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 17,
+      "cbo_obrigatorio": true,
+      "valor_final": 8.39,
+      "observacao": "Preencher o CBO do profissional responsável, conforme registro do atendimento."
+    },
+    {
+      "codigo": "0212010026",
+      "nome": "Prova de compatibilidade pré-transfusional I",
+      "apelidos": [
+        "transfusão",
+        "transfusao",
+        "pré-transfusão I",
+        "pre transfusao I",
+        "prova de compatibilidade I"
+      ],
+      "descricao": "Exame pré-transfusional de compatibilidade sanguínea, etapa I.",
+      "tipo": "Transfusão",
+      "setor_produtor": "70",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 17.04
+    },
+    {
+      "codigo": "0212010034",
+      "nome": "Prova de compatibilidade pré-transfusional II",
+      "apelidos": [
+        "transfusão",
+        "transfusao",
+        "pré-transfusão II",
+        "pre transfusao II",
+        "prova de compatibilidade II"
+      ],
+      "descricao": "Exame pré-transfusional de compatibilidade sanguínea, etapa II.",
+      "tipo": "Transfusão",
+      "setor_produtor": "70",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 17.04
+    },
+    {
+      "codigo": "0202120023",
+      "nome": "Determinação de grupo sanguíneo ABO (direta e reversa)",
+      "apelidos": [
+        "transfusão",
+        "transfusao",
+        "grupo ABO",
+        "tipagem ABO",
+        "ABO direta e reversa"
+      ],
+      "descricao": "Exame laboratorial para determinação do grupo sanguíneo ABO por provas direta e reversa.",
+      "tipo": "Transfusão",
+      "setor_produtor": "70",
+      "setor_solicitante": null,
+      "setor_solicitante_regra": "especialidade_medica_prontuario",
+      "prestador": 1,
+      "cbo_obrigatorio": false,
+      "valor_final": 0
     }
   ]
 }
